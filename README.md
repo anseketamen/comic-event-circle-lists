@@ -1,4 +1,4 @@
-# comic-event-allocations
+# comic-event-circle-lists
 
 同人誌即売会の配置アーカイブ
 
